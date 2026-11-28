@@ -88,12 +88,5 @@ public class PlayerHealth : MonoBehaviour {
         yield return new WaitForSeconds(1f);  // Wait until the particles finish
 
         gameObject.SetActive(false); // Deactivate the enemy for now
-
-        Invoke(nameof(ReloadScene), 0.5f);
-    }
-
-    void ReloadScene(){
-        // Reload the current scene
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

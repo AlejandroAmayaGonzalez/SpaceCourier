@@ -15,10 +15,12 @@ public class CollisionManager : MonoBehaviour {
     [Header("Particle Systems")]
     [SerializeField] private ParticleSystem explosionParticles;
     [SerializeField] private ParticleSystem landingParticles;
-    [SerializeField] private float crashDelay = 2f;
 
     [Header("HUD elements")]
     [SerializeField] private TextMeshProUGUI healthHUD;
+
+    [Header("Win/Loss")]
+    [SerializeField] private PauseManager pauseManager;
 
     PlayerHealth playerHealth;
     bool isControllable = true;
@@ -35,6 +37,8 @@ public class CollisionManager : MonoBehaviour {
         switch (collision.gameObject.tag){
             case "LandingPad":
                 DieOrSuccess(landingSuccessAudioClip, landingParticles, collision.gameObject);
+                // Allow to show the winning panel
+                pauseManager.SeeEndGamePanel(true);
                 break;
             case "Explosion":
                 playerHealth.TakeDamage(playerHealth.currentHealth);
@@ -106,12 +110,12 @@ public class CollisionManager : MonoBehaviour {
         particleSystem.Play();
 
         GetComponent<PlayerMovement>().enabled = false;
-
-        Invoke(nameof(ReloadScene), crashDelay);
     }
 
-    void ReloadScene(){
-        // Reload the current scene
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    /// <summary>
+    /// The player deactivates when it dies so shows the losing panel
+    /// </summary>
+    void OnDisable(){
+        pauseManager.SeeEndGamePanel(false);
     }
 }

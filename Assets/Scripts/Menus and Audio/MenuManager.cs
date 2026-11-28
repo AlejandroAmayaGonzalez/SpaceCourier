@@ -29,11 +29,6 @@ public class MenuManager : MonoBehaviour {
         SceneManager.LoadScene(levelName);
     }
 
-    public void RetryLevel(){
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-    }
-
     public void SeeControls(){
         mainMenuPanel.SetActive(false);
         controlsPanel.SetActive(true);
