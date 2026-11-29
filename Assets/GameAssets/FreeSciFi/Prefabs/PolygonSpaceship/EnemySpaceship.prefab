@@ -2311,7 +2311,7 @@ GameObject:
   - component: {fileID: 164696360095427263}
   - component: {fileID: -3699931857809619370}
   - component: {fileID: -8112073292058392062}
-  - component: {fileID: -7244979045151741208}
+  - component: {fileID: 9204092236167355565}
   m_Layer: 0
   m_Name: EnemySpaceship
   m_TagString: Enemy
@@ -2429,7 +2429,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   enemyData: {fileID: 11400000, guid: 475e6b80d6e352a489d2bf2fb3de6379, type: 2}
   currenthealth: 0
---- !u!114 &-7244979045151741208
+--- !u!114 &9204092236167355565
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2441,9 +2441,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 229ec68610f5f8a43a147db4914a6530, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyingEnemy
-  detectionRange: 7
-  loseRange: 10
-  moveSpeed: 3
+  detectionRange: 5
+  loseRange: 7
+  moveSpeed: 2
   floatingHeight: 1
   floatingDuration: 1
 --- !u!1 &7128141231592562727
