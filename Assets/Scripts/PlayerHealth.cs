@@ -1,7 +1,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Audio;
-using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour {
     
@@ -53,7 +52,6 @@ public class PlayerHealth : MonoBehaviour {
     /// Blinks and gives invulnerability to the player when is hit
     /// </summary>
     private IEnumerator Blink(int numberBlink){
-        
         isVulnerable = false;
 
         do{
@@ -76,7 +74,6 @@ public class PlayerHealth : MonoBehaviour {
     }
 
     private IEnumerator Die(){
-
         for (int i = 0; i < meshes.Length; i++){
             meshes[i].enabled = false;
         }

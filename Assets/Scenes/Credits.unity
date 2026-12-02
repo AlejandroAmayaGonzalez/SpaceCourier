@@ -1197,6 +1197,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd7524428f40b2b4da6f3ed8d92b77f7, type: 3}
+--- !u!1001 &1560243321
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7127115663216426502, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_Name
+      value: Global Volume
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 415.46866
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 590.03174
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1596.2965
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8194816711819844814, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 169ec35537227e7418e76ddee6fd3f98, type: 3}
 --- !u!1 &1583220205
 GameObject:
   m_ObjectHideFlags: 0
@@ -1254,7 +1311,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Skybox --> Key Mouse and Sean Duffy.
+  m_text: Skybox --> Materials by Key Mouse and Sean Duffy.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
   m_sharedMaterial: {fileID: -4372124151023810737, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
@@ -1346,7 +1403,7 @@ GameObject:
   - component: {fileID: 1675924833}
   - component: {fileID: 1675924832}
   m_Layer: 5
-  m_Name: ControlPanel
+  m_Name: CreditsPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1546,7 +1603,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Bullet model --> Free Bullet Pack by PolyOne Studio. '
+  m_text: "Bullet, Ammo --> Bullets by PolyOne Studio. \nAmmo by Evgenii Nickolskii. "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
   m_sharedMaterial: {fileID: -4372124151023810737, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
@@ -1890,7 +1947,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Environment --> FreeSciFi by Ebal Studios,  RocketBoost3D.
+  m_text: 'Environment --> FreeSciFi by Ebal Studios,
+
+    PolyAngel_Space by Poly Angel,
+
+    RocketBoost3D.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
   m_sharedMaterial: {fileID: -4372124151023810737, guid: a95aec39daf2858498aebd672fa0c82a, type: 2}
@@ -1980,3 +2041,4 @@ SceneRoots:
   - {fileID: 144886864}
   - {fileID: 1955103141}
   - {fileID: 870341919}
+  - {fileID: 1560243321}
