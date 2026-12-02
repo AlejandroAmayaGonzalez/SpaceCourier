@@ -11,7 +11,7 @@
 - Shoot and reloads by power-ups.
 - Enemy spawn zones.
 
-### Controls
+### 🕹️ Controls
 
 | Move        | A D            | 
 
