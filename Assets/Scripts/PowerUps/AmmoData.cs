@@ -8,5 +8,4 @@ public class AmmoData : ScriptableObject {
 
     [Header("Characteristics")]
     public int ammoAmount;
-
 }

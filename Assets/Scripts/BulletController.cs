@@ -13,9 +13,7 @@ public class BulletController : MonoBehaviour {
     [SerializeField] private AudioClip hitSound;
     [SerializeField] private AudioMixerGroup sfxGroup;
 
-    void OnEnable(){
-        Invoke(nameof(DeactivateBullet), bulletLifeTime);
-    }
+    void OnEnable(){ Invoke(nameof(DeactivateBullet), bulletLifeTime); }
 
     private void DeactivateBullet(){ gameObject.SetActive(false); }
 
