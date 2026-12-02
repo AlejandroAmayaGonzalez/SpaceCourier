@@ -14,7 +14,11 @@
 ### Controls
 
 | Move        | A D            | 
+
 | Thrust      | Hold Space Bar |
+
 | Slow Motion | Q (Toggle)     |
+
 | Shoot       | Left Click     |
+
 | Pause       | Esc            |
